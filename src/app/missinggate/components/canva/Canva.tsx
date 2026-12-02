@@ -84,6 +84,16 @@ const Canva: FC = () => {
         <iframe
           width="100%"
           height="240px"
+          src="https://www.youtube.com/embed/tGAazTWa-e4?si=i0hYDuW5NG9hHvaG"
+          title="Placeholder en Cafe Vintage Monterrey"
+          frameBorder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        ></iframe>
+        <iframe
+          width="100%"
+          height="240px"
           src="https://www.youtube.com/embed/xydGz2OTLTo"
           title="Placeholder en LeeBar Monterrey"
           frameBorder="0"
