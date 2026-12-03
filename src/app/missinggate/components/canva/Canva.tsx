@@ -29,28 +29,19 @@ const Canva: FC = () => {
       />
       <div className={styles.portada}>
         <Image
-          src="/photos/missinggate/portada_inopia.jpg"
+          src="/photos/missinggate/portada_desepoca.jpg"
           width={800}
           height={500}
-          alt="Portada Inopia"
+          alt="Portada Desépoca"
           className={styles.portadaImage}
         />
       </div>
 
       <div className={styles.links}>
-        <h3 className={styles.links__title}>inopia <span className={styles.links__span}>@</span></h3>
+        <h3 className={styles.links__title}>desépoca <span className={styles.links__span}>@</span></h3>
         <div className={styles.links__container}>
-          <a className={styles.links__item} href="https://music.apple.com/mx/album/inopia/1878212528" target="_blank" rel="noopener noreferrer">
-            apple music
-          </a>
-          <a className={styles.links__item} href="https://open.spotify.com/intl-es/album/0YUmndCLW6RxmpeicI2K2p?si=Q_6rkVNIQUOsLD6pi4I6MQ" target="_blank" rel="noopener noreferrer">
-            spotify
-          </a>
-          <a className={styles.links__item} href="https://placeholder-mx.bandcamp.com/album/inopia" target="_blank" rel="noopener noreferrer">
+          <a className={styles.links__item} href="https://placeholder-mx.bandcamp.com/album/des-poca" target="_blank" rel="noopener noreferrer">
             bandcamp
-          </a>
-          <a className={styles.links__item} href="https://www.youtube.com/watch?v=t0ijyI8sqZE&list=OLAK5uy_mu99QQ0SUlFxYe7xqO06wEwac_tvFLn3A" target="_blank" rel="noopener noreferrer">
-            youtube
           </a>
         </div>
       </div>
