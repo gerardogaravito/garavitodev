@@ -40,6 +40,9 @@ const Canva: FC = () => {
       <div className={styles.links}>
         <h3 className={styles.links__title}>desépoca <span className={styles.links__span}>@</span></h3>
         <div className={styles.links__container}>
+          <a className={styles.links__item} href="https://music.apple.com/mx/album/des%C3%A9poca/6840367515" target="_blank" rel="noopener noreferrer">
+            apple music
+          </a>
           <a className={styles.links__item} href="https://placeholder-mx.bandcamp.com/album/des-poca" target="_blank" rel="noopener noreferrer">
             bandcamp
           </a>
